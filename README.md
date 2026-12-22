@@ -9,7 +9,7 @@ Engenheiro de Software .NET | Desenvolvedor Full Stack Sênior — sistemas fina
 - RabbitMQ
 - SQL Server e MongoDB
 - Docker e Kubernetes
-- AWS e Azure DevOps
+- Azure DevOps
 
 ## O que eu faço
 
