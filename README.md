@@ -1,16 +1,23 @@
-## Hi there 👋
+# Cleiton Cristovam da Silva
 
-<!--
-**cleiton1986/cleiton1986** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engenheiro de Software .NET | Desenvolvedor Full Stack Sênior — sistemas financeiros, microsserviços e APIs.
 
-Here are some ideas to get you started:
+## Stack principal
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C# e .NET Core
+- React
+- RabbitMQ
+- SQL Server e MongoDB
+- Docker e Kubernetes
+- AWS e Azure DevOps
+
+## O que eu faço
+
+- Desenvolvimento de microsserviços e APIs REST
+- Arquitetura de software com Clean Architecture e DDD
+- Testes automatizados com xUnit
+- Sistemas corporativos e financeiros
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/paracarreirascleitoncristovam/)
